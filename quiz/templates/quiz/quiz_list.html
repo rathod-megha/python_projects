@@ -1,0 +1,12 @@
+
+<h1>Available Quizzes</h1>
+<ul>
+  {% for quiz in quizzes %}
+    <li>
+      <!-- Link to quiz detail page using quiz.id -->
+      <a href="{% url 'quiz_detail' quiz.id %}">{{ quiz.title }}</a>
+    </li>
+  {% empty %}
+    <li>No quizzes available.</li>
+  {% endfor %}
+</ul>

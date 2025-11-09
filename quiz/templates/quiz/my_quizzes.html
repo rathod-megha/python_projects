@@ -1,0 +1,22 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<h2 class="text-2xl font-bold mb-4">My Quizzes</h2>
+
+{% if submissions %}
+  <div class="space-y-4">
+   {% for submission in submissions %}
+    <div>
+        <p>{{ submission.quiz.title }} - Score: {{ submission.score }}/{{ submission.quiz.questions.count }}</p>
+        <a href="{% url 'quiz_result' submission.id %}">View Result</a>
+
+    </div>
+{% endfor %}
+
+  </div>
+{% else %}
+  <p>You haven't taken any quizzes yet.</p>
+{% endif %}
+
+{% endblock %}
+
