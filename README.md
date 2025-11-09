@@ -29,7 +29,6 @@ A full-stack Django web application to manage **quizzes and events** — built u
 | Database | SQLite |
 | Frontend | Django Templates + Tailwind CSS |
 | Authentication | Django built-in auth |
-| Optional API | Django REST Framework (can be added) |
 
 ---
 
@@ -37,10 +36,10 @@ A full-stack Django web application to manage **quizzes and events** — built u
 
 ### 1️⃣ Clone & Install
 ```bash
-git clone https://github.com/YOUR_USERNAME/quiz-events-app.git
+git clone https://github.com/rathod-megha/python_projects.git
 cd quiz-events-app
 python -m venv venv
-source venv/bin/activate  # on Windows: venv\Scripts\activate
+ # on Windows: venv\Scripts\activate
 pip install -r requirements.txt
 2️⃣ Migrate & Run
 bash
